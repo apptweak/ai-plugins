@@ -202,7 +202,7 @@ What an adapter may duplicate:
 Files deliberately **not** included:
 - **`.codex-plugin/plugin.json`:** Codex prefers a root `plugin.json` with the Agent Plugins `$schema`, and the inline `extensions.com.openai` block replaces the legacy overlay.
 - **`.cursor-plugin/plugin.json`:** Cursor loads Agent Plugins natively.
-- **`.mcp.json`:** Claude Code loads the canonical `mcp.json` (`streamable-http` is an accepted alias for `http`).
+- **`.mcp.json`:** Claude Code loads the canonical `mcp.json` (`streamable-http` is an accepted alias for `http`). The Claude directory notes that there is no `.mcp.json` ("agent-plugins manifest detected"). That note needs no action; AGENTS.md lists every directory finding that needs none.
 - **`.app.json`:** this requires a real, registered ChatGPT app ID; see the TODOs below.
 
 ### Validation
